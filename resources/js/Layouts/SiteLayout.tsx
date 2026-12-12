@@ -570,7 +570,7 @@ function WhatsAppStamp() {
 
     return (
         <a href={whatsappLink(settings.whatsapp, t('whatsapp_message'))} target="_blank" rel="noreferrer"
-            className={cn('fixed bottom-6 right-6 z-40 hidden items-center gap-3.5 bg-white py-2 pl-2 pr-5 text-ink shadow-[0_18px_40px_-20px_rgba(0,0,0,.45)] ring-1 ring-ink/10 transition-all duration-500 ease-lux hover:-translate-y-0.5 hover:ring-[#25D366] lg:flex',
+            className={cn('fixed bottom-6 left-6 z-40 hidden items-center gap-3.5 bg-white py-2 pl-2 pr-5 text-ink shadow-[0_18px_40px_-20px_rgba(0,0,0,.45)] ring-1 ring-ink/10 transition-all duration-500 ease-lux hover:-translate-y-0.5 hover:ring-[#25D366] lg:flex',
                 show ? 'translate-y-0 opacity-100' : 'pointer-events-none translate-y-4 opacity-0')}>
             <span className="flex h-11 w-11 shrink-0 items-center justify-center bg-[#25D366] text-white"><BrandMark brand="whatsapp" size={21} /></span>
             <span className="leading-tight">
